@@ -21,7 +21,9 @@ export default function HomePage() {
                 <p className="text-xl text-slate-600">정보는 모으고 목표는 사냥하는 팀 프로젝트 관리 툴</p>
                 <div className="flex gap-4">
                   <Button asChild size="lg" className="bg-black hover:bg-slate-800">
-                    <a href="https://veco-eight.vercel.app/onboarding" target="_blank" rel="noopener noreferrer">무료로 시작하기</a>
+                    <a href="https://web.vecoservice.shop/onboarding" target="_blank" rel="noopener noreferrer">
+                      무료로 시작하기
+                    </a>
                   </Button>
                 </div>
               </div>
